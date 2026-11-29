@@ -13,7 +13,7 @@
   },
   {
     "name": "Yairistic2",
-    "xp": 940
+    "xp": 1,255
   },
   {
     "name": "imNFCDragon",
@@ -21,7 +21,7 @@
   },
   {
     "name": "24 T Rizzle",
-    "xp": 495
+    "xp": 900
   },
   {
     "name": "TheRealZAqwed",
@@ -38,5 +38,9 @@
   {
     "name": "QuantumGD19",
     "xp": 120
+  },
+  {
+    "name": "FlukiGD",
+    "xp": 220
   }
 ]
