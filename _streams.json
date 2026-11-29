@@ -135,5 +135,32 @@
     "sortDate": "2026-11-27",
     "xp": 120,
     "rank": 3
-  }
+  },
+{
+    "id": 16,
+    "player": "24 T Rizzle",
+    "name": "Stream 6",
+    "date": "11/28/26",
+    "sortDate": "2026-11-28",
+    "xp": 405,
+    "rank": 1
+  },  
+{
+    "id": 17,
+    "player": "Yairistic2",
+    "name": "Stream 6",
+    "date": "11/28/26",
+    "sortDate": "2026-11-28",
+    "xp": 315,
+    "rank": 2
+  },
+  {
+    "id": 18,
+    "player": "FlukiGD",
+    "name": "Stream 6",
+    "date": "11/28/26",
+    "sortDate": "2026-11-28",
+    "xp": 220,
+    "rank": 3
+  },
 ]
