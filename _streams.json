@@ -163,4 +163,32 @@
     "xp": 220,
     "rank": 3
   }
+
+{
+    "id": 19,
+    "player": "Aaron Snyder",
+    "name": "Stream 7",
+    "date": "12/01/26",
+    "sortDate": "2026-12-01",
+    "xp": 345,
+    "rank": 1
+  },
+{
+    "id": 20,
+    "player": "Sameeknowsitall",
+    "name": "Stream 7",
+    "date": "12/01/26",
+    "sortDate": "2026-12-01",
+    "xp": 270,
+    "rank": 2
+  },
+{
+    "id": 21,
+    "player": "24 T Rizzle",
+    "name": "Stream 7",
+    "date": "12/01/26",
+    "sortDate": "2026-12-01",
+    "xp": 235,
+    "rank": 3
+  }
 ]
