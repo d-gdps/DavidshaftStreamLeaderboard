@@ -189,5 +189,32 @@
     "sortDate": "2026-12-01",
     "xp": 235,
     "rank": 3
-  }
+  },
+{
+    "id": 22,
+    "player": "24 T Rizzle",
+    "name": "Stream 8",
+    "date": "12/03/26",
+    "sortDate": "2026-12-03",
+    "xp": 460,
+    "rank": 1
+  },
+{
+    "id": 23,
+    "player": "Aaron Snyder",
+    "name": "Stream 8",
+    "date": "12/03/26",
+    "sortDate": "2026-12-03",
+    "xp": 140,
+    "rank": 2
+  },
+{
+    "id": 24,
+    "player": "OwenGMD",
+    "name": "Stream 8",
+    "date": "12/03/26",
+    "sortDate": "2026-12-03",
+    "xp": 135,
+    "rank": 3
+  }  
 ]
