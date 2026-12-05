@@ -216,5 +216,32 @@
     "sortDate": "2026-12-03",
     "xp": 135,
     "rank": 3
-  }  
+  },
+{
+    "id": 25,
+    "player": "ValekBore",
+    "name": "Stream 9",
+    "date": "12/05/26",
+    "sortDate": "2026-12-05",
+    "xp": 1000,
+    "rank": 1
+  },
+{
+    "id": 26,
+    "player": "24 T Rizzle",
+    "name": "Stream 9",
+    "date": "12/05/26",
+    "sortDate": "2026-12-05",
+    "xp": 640,
+    "rank": 2
+  },
+{
+    "id": 26,
+    "player": "Yairistic2",
+    "name": "Stream 9",
+    "date": "12/05/26",
+    "sortDate": "2026-12-05",
+    "xp": 405,
+    "rank": 3
+  }
 ]
