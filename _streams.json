@@ -243,5 +243,59 @@
     "sortDate": "2026-12-05",
     "xp": 405,
     "rank": 3
+  },
+  {
+    "id": 27,
+    "player": "Exotic",
+    "name": "Stream 10",
+    "date": "12/07/26",
+    "sortDate": "2026-12-07",
+    "xp": 245,
+    "rank": 1
+  },
+  {
+    "id": 28,
+    "player": "Yairistic2",
+    "name": "Stream 10",
+    "date": "12/07/26",
+    "sortDate": "2026-12-07",
+    "xp": 90,
+    "rank": 2
+  },
+  {
+    "id": 29,
+    "player": "Aaron Snyder",
+    "name": "Stream 10",
+    "date": "12/07/26",
+    "sortDate": "2026-12-07",
+    "xp": 75,
+    "rank": 3
+  },
+  {
+    "id": 30,
+    "player": "Yairistic2",
+    "name": "Stream 11",
+    "date": "12/10/26",
+    "sortDate": "2026-12-10",
+    "xp": 150,
+    "rank": 1
+  },
+  {
+    "id": 30,
+    "player": "Baela Vlogs",
+    "name": "Stream 11",
+    "date": "12/10/26",
+    "sortDate": "2026-12-10",
+    "xp": 125,
+    "rank": 2
+  },
+  {
+    "id": 30,
+    "player": "ValekBore",
+    "name": "Stream 11",
+    "date": "12/10/26",
+    "sortDate": "2026-12-10",
+    "xp": 90,
+    "rank": 3
   }
 ]
