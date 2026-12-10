@@ -13,7 +13,7 @@
   },
   {
     "name": "Yairistic2",
-    "xp": 1810
+    "xp": 1900
   },
   {
     "name": "imNFCDragon",
@@ -29,7 +29,7 @@
   },
   {
     "name": "Aaron Snyder",
-    "xp": 585
+    "xp": 660
   },
   {
     "name": "Solkro",
@@ -58,5 +58,9 @@
   {
     "name": "Baela Vlogs",
     "xp": 125
+  },
+  {
+    "name": "Exotic",
+    "xp": 245
   }
 ]
