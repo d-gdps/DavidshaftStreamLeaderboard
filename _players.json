@@ -62,5 +62,17 @@
   {
     "name": "Exotic",
     "xp": 245
+  },
+  {
+    "name": "TYC",
+    "xp": 50
+  },
+  {
+    "name": "Technic",
+    "xp": 50
+  },
+  {
+    "name": "kREVIVE",
+    "xp": 35
   }
 ]
