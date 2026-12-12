@@ -281,7 +281,7 @@
     "rank": 1
   },
   {
-    "id": 30,
+    "id": 31,
     "player": "Baela Vlogs",
     "name": "Stream 11",
     "date": "12/10/26",
@@ -290,12 +290,66 @@
     "rank": 2
   },
   {
-    "id": 30,
+    "id": 32,
     "player": "ValekBore",
     "name": "Stream 11",
     "date": "12/10/26",
     "sortDate": "2026-12-10",
     "xp": 90,
+    "rank": 3
+  },
+{
+    "id": 33,
+    "player": "ValekBore",
+    "name": "Stream 12",
+    "date": "12/11/26",
+    "sortDate": "2026-12-11",
+    "xp": 210,
+    "rank": 1
+  },
+  {
+    "id": 34,
+    "player": "Yairistic2",
+    "name": "Stream 12",
+    "date": "12/11/26",
+    "sortDate": "2026-12-11",
+    "xp": 170,
+    "rank": 2
+  },
+  {
+    "id": 35,
+    "player": "FlukiGD",
+    "name": "Stream 12",
+    "date": "12/11/26",
+    "sortDate": "2026-12-11",
+    "xp": 95,
+    "rank": 3
+  },
+{
+    "id": 36,
+    "player": "TYC",
+    "name": "Stream 13",
+    "date": "12/12/26",
+    "sortDate": "2026-12-12",
+    "xp": 50,
+    "rank": 1
+  },
+{
+    "id": 37,
+    "player": "Technic",
+    "name": "Stream 13",
+    "date": "12/12/26",
+    "sortDate": "2026-12-12",
+    "xp": 50,
+    "rank": 2
+  },
+  {
+    "id": 38,
+    "player": "kREVIVE",
+    "name": "Stream 13",
+    "date": "12/12/26",
+    "sortDate": "2026-12-12",
+    "xp": 35,
     "rank": 3
   }
 ]
