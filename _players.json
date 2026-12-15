@@ -13,7 +13,7 @@
   },
   {
     "name": "Yairistic2",
-    "xp": 2120
+    "xp": 2360
   },
   {
     "name": "imNFCDragon",
@@ -53,7 +53,7 @@
   },
   {
     "name": "ValekBore",
-    "xp": 1300
+    "xp": 1555
   },
   {
     "name": "Baela Vlogs",
@@ -78,5 +78,9 @@
   {
     "name": "JordiMV313",
     "xp": 45
+  },
+  {
+    "name": "Cryogenic Probe",
+    "xp": 160
   }
 ]
