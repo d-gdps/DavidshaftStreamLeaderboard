@@ -378,5 +378,32 @@
     "sortDate": "2026-12-13",
     "xp": 45,
     "rank": 3
-  }  
+  },
+  {
+    "id": 42,
+    "player": "ValekBore",
+    "name": "Stream 15",
+    "date": "12/14/26",
+    "sortDate": "2026-12-14",
+    "xp": 255,
+    "rank": 1
+  },
+  {
+    "id": 43,
+    "player": "Yairistic2",
+    "name": "Stream 15",
+    "date": "12/14/26",
+    "sortDate": "2026-12-14",
+    "xp": 240,
+    "rank": 2
+  },
+  {
+    "id": 44,
+    "player": "Cryogenic Probe",
+    "name": "Stream 15",
+    "date": "12/14/26",
+    "sortDate": "2026-12-14",
+    "xp": 160,
+    "rank": 3
+  }    
 ]
