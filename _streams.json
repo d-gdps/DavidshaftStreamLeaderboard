@@ -351,5 +351,32 @@
     "sortDate": "2026-12-12",
     "xp": 35,
     "rank": 3
-  }
+  },
+  {
+    "id": 39,
+    "player": "Aaron Snyder",
+    "name": "Stream 14",
+    "date": "12/13/26",
+    "sortDate": "2026-12-13",
+    "xp": 60,
+    "rank": 1
+  },
+  {
+    "id": 40,
+    "player": "Yairistic2",
+    "name": "Stream 14",
+    "date": "12/13/26",
+    "sortDate": "2026-12-13",
+    "xp": 50,
+    "rank": 2
+  },
+  {
+    "id": 41,
+    "player": "JordiMV213",
+    "name": "Stream 14",
+    "date": "12/13/26",
+    "sortDate": "2026-12-13",
+    "xp": 45,
+    "rank": 3
+  }  
 ]
