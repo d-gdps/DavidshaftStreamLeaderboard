@@ -13,7 +13,7 @@
   },
   {
     "name": "Yairistic2",
-    "xp": 2360
+    "xp": 2405
   },
   {
     "name": "imNFCDragon",
@@ -29,7 +29,7 @@
   },
   {
     "name": "Aaron Snyder",
-    "xp": 865
+    "xp": 945
   },
   {
     "name": "Solkro",
@@ -82,5 +82,9 @@
   {
     "name": "Cryogenic Probe",
     "xp": 160
+  },
+  {
+    "name": "Catman",
+    "xp": 45
   }
 ]
