@@ -430,5 +430,32 @@
     "sortDate": "2026-12-16",
     "xp": 145,
     "rank": 3
-  }  
+  },
+  {
+    "id": 48,
+    "player": "Aaron Snyder",
+    "name": "Stream 17",
+    "date": "12/17/26",
+    "sortDate": "2026-12-17",
+    "xp": 80,
+    "rank": 1
+  },
+  {
+    "id": 49,
+    "player": "Catman",
+    "name": "Stream 17",
+    "date": "12/17/26",
+    "sortDate": "2026-12-17",
+    "xp": 45,
+    "rank": 2
+  },
+  {
+    "id": 50,
+    "player": "Yairistic2",
+    "name": "Stream 17",
+    "date": "12/17/26",
+    "sortDate": "2026-12-17",
+    "xp": 45,
+    "rank": 3
+  }
 ]
