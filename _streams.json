@@ -457,5 +457,59 @@
     "sortDate": "2026-12-17",
     "xp": 45,
     "rank": 3
-  }
+  },
+  {
+    "id": 51,
+    "player": "ValekBore",
+    "name": "Stream 18",
+    "date": "12/18/26",
+    "sortDate": "2026-12-18",
+    "xp": 205,
+    "rank": 1
+  },
+  {
+    "id": 52,
+    "player": "Yairistic2",
+    "name": "Stream 18",
+    "date": "12/18/26",
+    "sortDate": "2026-12-18",
+    "xp": 190,
+    "rank": 2
+  },
+  {
+    "id": 53,
+    "player": "Aaron Snyder",
+    "name": "Stream 18",
+    "date": "12/18/26",
+    "sortDate": "2026-12-18",
+    "xp": 65,
+    "rank": 3
+  },
+  {
+    "id": 54,
+    "player": "Yairistic2",
+    "name": "Stream 19",
+    "date": "12/18/26",
+    "sortDate": "2026-12-18",
+    "xp": 260,
+    "rank": 1
+  },
+  {
+    "id": 55,
+    "player": "Baela Vlogs",
+    "name": "Stream 19",
+    "date": "12/18/26",
+    "sortDate": "2026-12-18",
+    "xp": 150,
+    "rank": 2
+  },
+  {
+    "id": 55,
+    "player": "ValekBore",
+    "name": "Stream 19",
+    "date": "12/18/26",
+    "sortDate": "2026-12-18",
+    "xp": 120,
+    "rank": 3
+  } 
 ]
