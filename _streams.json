@@ -511,5 +511,32 @@
     "sortDate": "2026-12-18",
     "xp": 120,
     "rank": 3
+  },
+  {
+    "id": 56,
+    "player": "Baela Vlogs",
+    "name": "Stream 20",
+    "date": "12/19/26",
+    "sortDate": "2026-12-19",
+    "xp": 325,
+    "rank": 1
+  },
+  {
+    "id": 57,
+    "player": "Yairistic2",
+    "name": "Stream 20",
+    "date": "12/19/26",
+    "sortDate": "2026-12-19",
+    "xp": 165,
+    "rank": 2
+  },
+  {
+    "id": 58,
+    "player": "Cryogenic Probe",
+    "name": "Stream 20",
+    "date": "12/19/26",
+    "sortDate": "2026-12-19",
+    "xp": 115,
+    "rank": 3
   }
 ]
