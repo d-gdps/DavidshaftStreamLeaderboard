@@ -565,5 +565,32 @@
     "sortDate": "2026-12-29",
     "xp": 195,
     "rank": 3
-  }
+  },
+  {
+    "id": 62,
+    "player": "ValekBore",
+    "name": "Stream 22/23",
+    "date": "12/30/26",
+    "sortDate": "2026-12-30",
+    "xp": 120,
+    "rank": 1
+  },
+  {
+    "id": 63,
+    "player": "Yairistic2",
+    "name": "Stream 22/23",
+    "date": "12/30/26",
+    "sortDate": "2026-12-30",
+    "xp": 90,
+    "rank": 2
+  },
+  {
+    "id": 63,
+    "player": "TYC",
+    "name": "Stream 22/23",
+    "date": "12/30/26",
+    "sortDate": "2026-12-30",
+    "xp": 70,
+    "rank": 3
+  }  
 ]
